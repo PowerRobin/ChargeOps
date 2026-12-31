@@ -1,0 +1,13 @@
+update_reference,demo_reference,status,updated_at,note
+UPD-001,DEMO-001,Reported,2026-12-21T17:00:00Z,Driver reports low screen contrast.
+UPD-002,DEMO-001,Triaged,2026-12-21T17:20:00Z,Schedule a display check during the next inspection.
+UPD-003,DEMO-002,Reported,2026-12-21T16:10:00Z,Fault message received.
+UPD-004,DEMO-002,Triaged,2026-12-21T16:22:00Z,Repeated fault confirmed.
+UPD-005,DEMO-002,Dispatched,2026-12-21T16:45:00Z,Site visit requested.
+UPD-006,DEMO-003,Reported,2026-12-21T19:00:00Z,Two attempts failed at the reader.
+UPD-007,DEMO-004,Reported,2026-12-20T08:00:00Z,Code cannot be scanned.
+UPD-008,DEMO-004,Triaged,2026-12-20T08:25:00Z,Replacement label prepared.
+UPD-009,DEMO-004,Resolved,2026-12-20T11:00:00Z,Label replaced and scan verified.
+UPD-010,DEMO-005,Reported,2026-12-19T10:00:00Z,Instruction panel missing.
+UPD-011,DEMO-005,Triaged,2026-12-19T10:30:00Z,Replacement panel located.
+UPD-012,DEMO-005,Resolved,2026-12-19T14:15:00Z,New panel fitted and checked.

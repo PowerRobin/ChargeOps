@@ -1,0 +1,6 @@
+demo_reference,title,station_code,point_code,source,category,severity,status,reported_at,sla_due_at
+DEMO-001,Display difficult to read,DE*HHM*E610,DE*HHM*E610*02,Driver,Display,Normal,Triaged,2026-12-21T17:00:00Z,2026-12-22T17:00:00Z
+DEMO-002,Connector reports a fault,DE*HHM*E090,DE*HHM*E090*01,Auto-Telemetry,Connector,High,Dispatched,2026-12-21T16:10:00Z,2026-12-21T22:10:00Z
+DEMO-003,Reader fails to start session,DE*HHM*E1189,DE*HHM*E1189*01,Driver,Authentication,High,Reported,2026-12-21T19:00:00Z,2026-12-22T01:00:00Z
+DEMO-004,QR label faded,DE*HHM*E083,DE*HHM*E083*01,Inspection,Signage,Normal,Resolved,2026-12-20T08:00:00Z,2026-12-21T08:00:00Z
+DEMO-005,Charging instructions missing,DE*HHM*E086,DE*HHM*E086*02,Inspection,Signage,Normal,Resolved,2026-12-19T10:00:00Z,2026-12-20T10:00:00Z
