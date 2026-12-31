@@ -1,5 +1,19 @@
 # Episode 1 — Connect the workbench
 
-> Check Node, pac and pa versions and show which environment each signed-in tool targets. Use Dataverse MCP to confirm a read from ChargeOps-Dev. Stop on a target mismatch. Report which optional servers (FlowAgent, Canvas Authoring, Fluent UI) are available.
+## 1. Git
 
-> After I confirm the development environment, create or reuse the unmanaged ChargeOps solution with publisher ElbGrid (prefix elbg). Confirm its publisher and show the two latest plug readings, one per plug, from Hamburg's public SensorThings service for Things(8543). Keep those live values separate from the training snapshot.
+> Initialize Git in this folder.
+
+## 2. Agents and skills
+
+> Install these agents and skills, and enable them only for this project: https://github.com/microsoft/power-platform-skills
+
+## 3. Sign in
+
+Attach a screenshot of your environment details and fill in your own account.
+
+> Sign in all the tools to this environment, including the Dataverse CLI and the Dataverse MCP server. The user is `<your account>`.
+
+## 4. Test
+
+> Test everything without writing any data.

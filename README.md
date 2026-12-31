@@ -1,7 +1,7 @@
 # ChargeOps
 Build a charging network operations app for ElbGrid, a fictional operator, using real Hamburg charging data and fictional service tickets.
 
-- [Click along with the series](click-along/README.md) — prerequisites and prompts for episodes 00–16.
+- [Click along with the series](click-along/README.md) — prerequisites and prompts for episodes 01–03.
 - [Finished versions](finished-versions/) — reserved for future releases.
 - [Power Apps design skill](skills/fluent2-power-platform/) — copy the entire `fluent2-power-platform` folder into `.github/skills/` in your own workspace. Reload your agent session and ask it to use `fluent2-power-platform` for your Power Apps UI. No MCP server is required for the design rules. Based on [Scott Durow's MIT-licensed skill collection](https://github.com/scottdurow/power-platform-full-stack-skills#license).
 
